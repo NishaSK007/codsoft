@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Board</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    .hero {
+      background: #007BFF;
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px;
+      width: 280px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    input, textarea, select, button {
+      width: 95%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+
+    button {
+      background: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .search {
+      width: 90%;
+      margin: 20px auto;
+      display: block;
+      padding: 10px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Job Board Portal</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#jobs">Jobs</a>
+    <a href="#employer">Employer</a>
+    <a href="#candidate">Candidate</a>
+    <a href="#login">Login</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <h2>Welcome to Job Board</h2>
+  <p>Find your dream job easily</p>
+</section>
+
+<section>
+  <h2>Featured Jobs</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Frontend Developer</h3>
+      <p>Company: TechSoft</p>
+      <p>Location: Chennai</p>
+    </div>
+
+    <div class="card">
+      <h3>Data Analyst</h3>
+      <p>Company: DataCorp</p>
+      <p>Location: Bangalore</p>
+    </div>
+  </div>
+</section>
+
+<!-- JOB LIST -->
+<section id="jobs">
+  <h2>Job Listings</h2>
+
+  <input class="search" placeholder="Search jobs...">
+
+  <div class="container">
+    <div class="card">
+      <h3>Backend Developer</h3>
+      <p>Company: Infosys</p>
+      <p>Location: Chennai</p>
+      <p>Experience: 2+ years</p>
+    </div>
+
+    <div class="card">
+      <h3>UI Designer</h3>
+      <p>Company: Wipro</p>
+      <p>Location: Hyderabad</p>
+      <p>Experience: 1+ year</p>
+    </div>
+  </div>
+</section>
+
+<!-- JOB DETAIL -->
+<section>
+  <h2>Job Detail</h2>
+
+  <div class="card">
+    <h3>Frontend Developer</h3>
+    <p><b>Company:</b> TechSoft</p>
+    <p><b>Location:</b> Chennai</p>
+    <p><b>Description:</b> Looking for React developer with UI skills.</p>
+
+    <h4>Apply</h4>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Email">
+      <input type="file">
+      <button>Apply</button>
+    </form>
+  </div>
+</section>
+
+<!-- EMPLOYER DASHBOARD -->
+<section id="employer">
+  <h2>Employer Dashboard</h2>
+
+  <div class="card">
+    <h3>Post a Job</h3>
+    <input placeholder="Job Title">
+    <input placeholder="Company">
+    <input placeholder="Location">
+    <textarea placeholder="Job Description"></textarea>
+    <button>Post Job</button>
+  </div>
+</section>
+
+<!-- CANDIDATE DASHBOARD -->
+<section id="candidate">
+  <h2>Candidate Dashboard</h2>
+
+  <div class="card">
+    <h3>Profile</h3>
+    <input placeholder="Name">
+    <input placeholder="Email">
+    <button>Update Profile</button>
+  </div>
+
+  <div class="card">
+    <h3>My Applications</h3>
+    <p>Frontend Developer - Applied</p>
+    <p>Data Analyst - Applied</p>
+  </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+  <h2>Login</h2>
+
+  <div class="card">
+    <input placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </div>
+
+  <div class="card">
+    <h3>Register</h3>
+    <input placeholder="Name">
+    <input placeholder="Email">
+    <input type="password" placeholder="Password">
+    <select>
+      <option>Candidate</option>
+      <option>Employer</option>
+    </select>
+    <button>Register</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Job Board | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
